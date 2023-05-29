@@ -10,7 +10,7 @@
 #### 垃圾回收机制
 
 #### GMP模型
-##### G（gorputine）
+##### G（goroutine）  独立的栈空间，共享程序堆空间，调度由用户控制，协程是轻量级的线程
 * G(goroutine) Go协程，每个go关键字都会创建一个协程，他存储了goroutine的执行stack信息（运行时的栈信息），goroutine状态以及goroutine的任务函数等
 * 在G眼中只有P，P就是运行G的CPU
 ##### M（machine）
